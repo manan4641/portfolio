@@ -33,8 +33,8 @@ export const CATS: SkillCat[] = [
   { name: "Design", skills: ["Figma", "UI/UX Design", "Mobile App Design", "Web App Design", "Responsive Web Design", "Prototyping"] },
   {
     name: "Performance & SEO",
-    skills: ["Core Web Vitals", "Website Speed Optimization", "Technical SEO", "Website Security", "Website Migrations"],
-    short: ["Core Web Vitals", "Speed Optimization", "Technical SEO", "Security", "Migrations"],
+    skills: ["Core Web Vitals", "Website Speed Optimization", "Technical SEO", "Website Security", "Website Migrations", "Landing Page"],
+    short: ["Core Web Vitals", "Speed Optimization", "Technical SEO", "Security", "Migrations", "Landing Page"],
   },
   { name: "Hosting & Integrations", skills: ["WP Engine", "Hostinger", "Vercel Deployment", "DNS Management", "Hosting Management", "Zapier", "CRM Integrations", "Google Analytics"] },
   {
@@ -47,7 +47,7 @@ export const CATS: SkillCat[] = [
 type RawProject = [name: string, url: string, period: string, loc: string, cats: string[], tags: string[], desc: string, featured?: 1];
 const RAW_PROJECTS: RawProject[] = [
   ["Allied Bank", "https://www.abl.com/", "2019 – 2022", "Pakistan", ["Corporate", "Maintenance"], ["PHP", "Security", "Enterprise"], "Enterprise-level maintenance and revamp of the corporate web presence for one of Pakistan's largest banks, delivered under strict security, approval, and uptime requirements.", 1],
-  ["Ashton Gray", "https://ashton-gray.co.uk/", "Oct 2026 - Present", "Luton, United Kingdom", ["WordPress", "Corporate"], ["WordPress", "Elementor", "Real Estate"], "Developed sales and lettings website for an estate agent in Luton, with property search by area and bedrooms, listings to buy and rent, and valuation booking for sellers and landlords at Creoforma.", 1],
+  ["Ashton Gray", "https://ashton-gray.com/", "Oct 2026 - Present", "Luton, United Kingdom", ["WordPress", "Corporate"], ["WordPress", "Elementor", "Real Estate"], "Developed sales and lettings website for an estate agent in Luton, with property search by area and bedrooms, listings to buy and rent, and valuation booking for sellers and landlords at Creoforma.", 1],
   ["LP Cabinets", "http://lpcabinets.com.au/", "Aug 2026 – Present", "Australia", ["WordPress", "Development & Maintenance"], ["WordPress", "Cabinetry", "Maintenance"], "Front-end and back-end development plus ongoing maintenance of a cabinetry (builders and designers) website for an Australian client at Legacy Media.", 1],
   ["Creoforma", "https://creoforma.co.uk/", "Oct 2026 – Present", "United Kingdom", ["Corporate"], ["Digital Agency", "WordPress"], "Website for a UK digital agency that provides user-centric digital solutions and strategic insight to businesses.", 1],
   ["Anosh Foundation", "https://anoshfoundation.com/", "Mar – Apr 2025", "Global", ["WordPress"], ["WordPress", "NGO", "CMS"], "A global NGO platform with a scalable structure for events and donations. End-to-end WordPress delivery covering CMS setup, page architecture, and front-end implementation."],
@@ -56,6 +56,7 @@ const RAW_PROJECTS: RawProject[] = [
   ["Sunnah Charity", "https://sunnah.org.uk/", "May – Dec 2024", "United Kingdom", ["WordPress", "E-commerce"], ["WooCommerce", "PHP", "jQuery", "HTML5", "CSS3"], "Led development of a WooCommerce charity website from start to finish, including theme customization, donation flows and custom development.", 1],
   ["Gengear Generators", "https://gengear.com.au/", "Dec 2025 – Feb 2026", "Australia", ["WordPress", "Corporate"], ["WordPress", "Figma", "DNS & Hosting"], "A power management website for an Australian client, built at One Click Digital. Designed in Figma, then developed front-end and back-end, including DNS and hosting.", 1],
   ["Kuchenmeister", "https://kuchenmeister.co.uk/", "Feb – Mar 2025", "United Kingdom", ["WordPress", "Corporate"], ["WordPress", "Interior Design", "Luxury"], "A luxury modern kitchen design website showcasing premium collections and bespoke interior solutions."],
+  ["Band Blounge", "https://bandblounge.co.uk/", "Oct 2026 – Nov 2026", "United Kingdom", ["WordPress", "Restaurant"], ["WordPress", "Claude Design", "DNS & Hosting"], "A Restaurant website developed for a UK client, built at Creoforma. Designed in Claude design, then developed front-end and back-end in wordpress, including DNS and hosting.", 1],
   ["One Click Digital", "https://oneclickdigital.net.au/", "Feb 2025 – Present", "Australia", ["WordPress", "Maintenance"], ["WordPress", "Maintenance", "Design"], "Ongoing maintenance, design customization, and development for a digital agency platform."],
   ["The Tiles Outlet", "https://thetilesoutlet.com/", "Dec 2024 – Mar 2025", "—", ["E-commerce"], ["E-commerce", "Retail", "Design"], "An online store for luxury home and bathroom tiles, built around seamless product browsing."],
   ["Ace Infrastructure", "https://aceinfrastructure.co.uk/", "Nov 2024 – Feb 2025", "United Kingdom", ["Corporate"], ["Engineering", "Corporate", "Consultancy"], "Corporate website for a specialist engineering and consultancy firm serving railway and civil projects for Tier 1 and Tier 2 suppliers."],
